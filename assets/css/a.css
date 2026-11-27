@@ -67,7 +67,7 @@ body { background: var(--fundo); color: var(--tinta); font: 400 16px/1.6 var(--t
 .a-menu__ig { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; color: var(--tinta-2); text-decoration: none; }
 
 /* ——— capa ——— */
-.a-capa { position: relative; display: grid; align-items: end; min-height: clamp(560px, 92svh, 860px); overflow: hidden; isolation: isolate; }
+.a-capa { position: relative; display: grid; align-items: end; min-height: clamp(560px, 86svh, 860px); overflow: hidden; isolation: isolate; }
 .a-capa__foto { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
 .a-capa::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(10 10 10 / .6) 0%, rgb(10 10 10 / .05) 30%, rgb(10 10 10 / .7) 66%, var(--fundo) 98%); }
 .a-capa__texto { padding: 120px 0 clamp(40px, 8vw, 96px); }
