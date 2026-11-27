@@ -5,6 +5,9 @@
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
 /* a página acaba na última linha do rodapé: nada de espaço nem faixa a seguir (regra do Renato, 27 nov 2026) */
 body { margin: 0; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+/* nas páginas curtas o rodapé fica no fundo do ecrã (sem a faixa do fundo da página por baixo dele) */
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+main { flex: 1 0 auto; }
 h1, h2, h3, h4, p, ul, ol, figure, blockquote, pre { margin: 0; }
 ul[class], ol[class] { list-style: none; padding: 0; }
 img, svg { display: block; max-width: 100%; }

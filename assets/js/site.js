@@ -24,6 +24,7 @@
     verBarra();
     window.addEventListener('scroll', verBarra, { passive: true });
     window.addEventListener('resize', verBarra);
+    if ('ResizeObserver' in window) new ResizeObserver(verBarra).observe(document.body);
   }
 
   // menu do telemóvel
