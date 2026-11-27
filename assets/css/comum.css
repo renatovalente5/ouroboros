@@ -3,7 +3,8 @@
    propostas. O aspeto de cada site está em a.css, b.css e c.css. */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
-body { margin: 0; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; padding-bottom: 72px; }
+/* a página acaba na última linha do rodapé: nada de espaço nem faixa a seguir (regra do Renato, 27 nov 2026) */
+body { margin: 0; font-variant-numeric: lining-nums; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
 h1, h2, h3, h4, p, ul, ol, figure, blockquote, pre { margin: 0; }
 ul[class], ol[class] { list-style: none; padding: 0; }
 img, svg { display: block; max-width: 100%; }
@@ -58,6 +59,9 @@ p, li, dd, label { text-wrap: pretty; }
 .propostas > span { padding: 0 8px 0 10px; opacity: .7; }
 .propostas a { color: #fff; text-decoration: none; padding: 9px 12px; border-radius: 999px; white-space: nowrap; }
 .propostas a[aria-current="true"] { background: #fff; color: #111; }
+/* quando a última linha do rodapé chega ao fundo do ecrã, a barra sai (em vez de deixar espaço por baixo do rodapé) */
+.propostas { transition: opacity .25s, transform .25s, visibility 0s; }
+.propostas.escondida { opacity: 0; visibility: hidden; transform: translate(-50%, 18px); transition: opacity .25s, transform .25s, visibility 0s .25s; }
 @media (max-width: 400px) { .propostas > span { display: none; } .propostas a { padding: 9px 10px; } }
 
 @media (prefers-reduced-motion: reduce) {

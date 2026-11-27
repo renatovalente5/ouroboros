@@ -12,6 +12,20 @@
     window.addEventListener('scroll', ver, { passive: true });
   }
 
+  // barra das propostas (pré-visualização): sai quando a última linha do rodapé está por baixo dela, para não a
+  // tapar — assim a página não precisa de espaço extra depois do rodapé
+  const barra = $('.propostas');
+  const baseRodape = $('footer [class*="rodape__base"]');
+  if (barra && baseRodape) {
+    const verBarra = () => {
+      const r = baseRodape.getBoundingClientRect();
+      barra.classList.toggle('escondida', r.top < window.innerHeight && r.bottom > window.innerHeight - 80);
+    };
+    verBarra();
+    window.addEventListener('scroll', verBarra, { passive: true });
+    window.addEventListener('resize', verBarra);
+  }
+
   // menu do telemóvel
   const painel = $('[data-painel-menu]');
   const abrir = $$('[data-menu]');
