@@ -7,7 +7,8 @@ As encomendas fazem-se pelo WhatsApp, com a peça, a cor e o tamanho já escrito
   com o seu cabeçalho, rodapé, início, coleção e ficha (o conteúdo e os textos legais são os mesmos):
   - A «Tatame» na raiz — preta e dourada, Anton + Public Sans;
   - B «Ciclo» em `/propostas/b/` — cor de osso, calma, Commissioner;
-  - C «Faixa» em `/propostas/c/` — branca com as cores das faixas, Michroma + Chivo.
+  - C «Faixa» em `/propostas/c/` — branca com as cores das faixas, Michroma + Chivo (construída, mas fora da
+    barrinha das propostas: à marca só se enviaram a A e a B, a 27 nov 2026).
 - Conteúdo: `content/marca.json` (textos e contactos da marca, com as fontes) e `content/produtos.json` (as peças).
   O que a marca ainda não disse (preços, tamanhos, pagamentos, envios, identificação) aparece «[por confirmar: …]».
 - Imagens: `media/` (recortes das publicações e do destaque #THECYCLE, sem os textos por cima) →
