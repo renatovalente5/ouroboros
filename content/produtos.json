@@ -1,0 +1,33 @@
+{
+  "categorias": [
+    { "id": "rashguards", "nome": "Rashguards", "frase": "Para o No-Gi." },
+    { "id": "sweats", "nome": "Sweats", "frase": "Para antes e depois do treino." }
+  ],
+  "produtos": [
+    {
+      "id": "rashguard",
+      "nome": "Rashguard Ouroboros",
+      "categoria": "rashguards",
+      "linha": "Manga curta · No-Gi",
+      "descricao": "Preta, com as mangas e as laterais na cor que escolheres e a marca no peito. Feita para treinar com estilo no tatame.",
+      "preco": null,
+      "cores": [
+        { "id": "roxa", "nome": "Roxa", "rotulo": "mangas roxas", "hex": "#5B2389", "imagem": "rashguard-roxa.svg" },
+        { "id": "branca", "nome": "Branca", "rotulo": "mangas brancas", "hex": "#F3F2EE", "imagem": "rashguard-branca.svg" }
+      ],
+      "tamanhos": ["S", "M", "L", "XL", "XXL"],
+      "desenho": true
+    },
+    {
+      "id": "hoodie",
+      "nome": "Hoodie Ouroboros",
+      "categoria": "sweats",
+      "linha": "Sweat com capuz · Preta",
+      "descricao": "Sweat preta com capuz. Nas costas, o emblema da Ouroboros: dois atletas de Jiu-Jitsu e a frase «The cycle never ends».",
+      "preco": null,
+      "cores": [],
+      "imagens": ["sweat-the-cycle-costas"],
+      "tamanhos": ["S", "M", "L", "XL", "XXL"]
+    }
+  ]
+}

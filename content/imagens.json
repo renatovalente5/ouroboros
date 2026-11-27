@@ -1,0 +1,61 @@
+{
+ "cumprimento": {
+  "w": 1080,
+  "h": 850,
+  "larguras": [
+   480,
+   800,
+   1080
+  ],
+  "tipo": "fotos"
+ },
+ "faixa": {
+  "w": 1080,
+  "h": 900,
+  "larguras": [
+   480,
+   800,
+   1080
+  ],
+  "tipo": "fotos"
+ },
+ "finalizacao": {
+  "w": 1080,
+  "h": 864,
+  "larguras": [
+   480,
+   800,
+   1080
+  ],
+  "tipo": "fotos"
+ },
+ "guarda": {
+  "w": 1080,
+  "h": 648,
+  "larguras": [
+   480,
+   800,
+   1080
+  ],
+  "tipo": "fotos"
+ },
+ "projecao": {
+  "w": 540,
+  "h": 1050,
+  "larguras": [
+   480,
+   540
+  ],
+  "tipo": "fotos"
+ },
+ "sweat-the-cycle-costas": {
+  "w": 856,
+  "h": 856,
+  "larguras": [
+   480,
+   800,
+   856
+  ],
+  "tipo": "produtos"
+ }
+}

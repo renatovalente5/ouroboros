@@ -1,0 +1,7 @@
+/* Letras do site (só o latim; servidas daqui, sem pedidos à Google). Uma família por proposta:
+   A «Tatame»: Anton + Public Sans · B «Ciclo»: Commissioner · C «Faixa»: Michroma + Chivo */
+@font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url(anton.woff2) format('woff2'); }
+@font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(public-sans.woff2) format('woff2'); }
+@font-face { font-family: 'Commissioner'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(commissioner.woff2) format('woff2'); }
+@font-face { font-family: 'Michroma'; font-style: normal; font-weight: 400; font-display: swap; src: url(michroma.woff2) format('woff2'); }
+@font-face { font-family: 'Chivo'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(chivo.woff2) format('woff2'); }
