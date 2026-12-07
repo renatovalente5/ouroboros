@@ -9,7 +9,9 @@
   --titulo: 'Michroma', 'Eurostile', 'Arial Black', sans-serif;
   --texto: 'Chivo', system-ui, -apple-system, sans-serif;
   --raio: 24px;
-  color-scheme: light;
+  /* «light dark», sem nenhum estilo escuro: o navegador das apps da Meta no Android, com o telemóvel em modo escuro,
+     escurece sozinho as páginas que não dizem que sabem ser escuras. Como as cores são todas explícitas, fica clara. */
+  color-scheme: light dark;
 }
 body { background: var(--fundo); color: var(--tinta); font: 400 16px/1.6 var(--texto); }
 ::selection { background: var(--roxo); color: #fff; }
