@@ -13,6 +13,8 @@
      escurece sozinho as páginas que não dizem que sabem ser escuras. Como as cores são todas explícitas, fica clara. */
   color-scheme: light dark;
 }
+/* No computador em modo escuro, o «light dark» punha a barra de deslocamento escura: fica com as cores da do modo claro. */
+@media (prefers-color-scheme: dark) { :root { scrollbar-color: #c1c1c1 #fafafa; } }
 body { background: var(--fundo); color: var(--tinta); font: 400 16px/1.6 var(--texto); }
 ::selection { background: var(--roxo); color: #fff; }
 
