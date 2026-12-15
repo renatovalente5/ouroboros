@@ -3,7 +3,7 @@
 Site da **Ouroboros Fightwear** (@ouroborosfw): roupa de BJJ e No-Gi em Portugal, «The cycle never ends».
 As encomendas fazem-se pelo WhatsApp, com a peça, a cor e o tamanho já escritos na mensagem.
 
-- Pré-visualização: https://renatovalente5.github.io/ouroboros/ (noindex). Três sites para a marca escolher, cada um
+- Pré-visualização (noindex): num Worker da Cloudflare só de ficheiros (`ouroboros-site`, desde 14 dez 2026; o endereço está na variável `SITE_URL` do repositório). Três sites para a marca escolher, cada um
   com o seu cabeçalho, rodapé, início, coleção e ficha (o conteúdo e os textos legais são os mesmos):
   - A «Tatame» na raiz — preta e dourada, Anton + Public Sans;
   - B «Ciclo» em `/propostas/b/` — cor de osso, calma, Commissioner;
