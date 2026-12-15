@@ -109,7 +109,7 @@ ${identificacao()}
   <li><strong>Este site</strong> não usa cookies nem estatísticas e não tem formulários.</li>
 </ul>
 <h2>A quem os damos</h2>
-${destinatariosHtml({ alojamento: 'github', email: 'google', whatsapp: true, instagram: true }, { formato: 'lista' })}
+${destinatariosHtml({ alojamento: 'cloudflare', email: 'google', whatsapp: true, instagram: true }, { formato: 'lista' })}
 <h2>Os seus direitos</h2>
 ${direitosHtml({ email: MARCA.email })}`,
 };
